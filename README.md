@@ -1,4 +1,4 @@
-# Vaccine Scheduler Java
+# Vaccine Appointment Reservation System
 
 This is a Java application for managing vaccine scheduling. It connects to a database to keep track of patients, caregivers, and vaccine appointments.
 
