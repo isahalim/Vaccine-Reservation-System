@@ -29,7 +29,7 @@ By default, the project is set up to connect to a local SQLite database.
 
 ## Running with Remote Amazon Aurora (PostgreSQL)
 
-If you prefer to connect to a remote Amazon Aurora database, follow these steps to configure the project properly:
+If you prefer to connect to a remote Amazon Aurora database, follow the steps below to configure the project properly:
 
 ### 1. Update the Code
 Navigate to `src/main/scheduler/db/ConnectionManager.java`. 
